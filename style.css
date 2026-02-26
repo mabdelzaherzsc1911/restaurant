@@ -1,0 +1,218 @@
+/* style.css */
+
+/* Custom branding colors */
+:root {
+  --primary-color: #facc15;   /* Tailwind yellow-400 */
+  --accent-color: #dc2626;    /* Tailwind red-600 */
+  --dark-color: #1f2937;      /* Tailwind gray-800 */
+  --light-color: #ffffff;
+}
+
+/* General reset */
+body {
+   background-color: #fff7ed;
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--dark-color);
+}
+
+/* Navbar */
+nav {
+  /* background-color: rgb(74, 112, 161); */
+  color: var(--light-color);
+  font-weight: 600;
+  /* opacity: .2; */
+  
+}
+
+nav a {
+  color: var(--light-color);
+  transition: color 0.2s ease;
+/* padding-left: 6%; */
+/* align-items: center; */
+  
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.nav-links {
+  position: absolute;
+  left: 70%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: var(--dark-color);
+}
+.head{
+     background: url(https://media.istockphoto.com/id/637275080/photo/mcdonalds-exterior.jpg?s=612x612&w=0&k=20&c=2boXi-q35Isycmmte3vpnyo3FTtnGrpo6TxHzh-EZ30=);
+  background-size: cover;
+  /* text-align: center; */
+  background-repeat: no-repeat;
+  /* padding: 3rem 3rem; */
+  /* height: 90%; */
+  background-size: 1600px 500px;
+}
+
+/* Hero Section */
+header {
+  /* background: url(https://media.istockphoto.com/id/637275080/photo/mcdonalds-exterior.jpg?s=612x612&w=0&k=20&c=2boXi-q35Isycmmte3vpnyo3FTtnGrpo6TxHzh-EZ30=); */
+  /* background-size: cover; */
+  text-align: center;
+  background-repeat: no-repeat;
+  padding: 3rem 3rem;
+  /* height: 90%; */
+  background-size: 100% 100%;
+}
+
+header h2 {
+  font-size: 3rem;
+  font-weight: bold; 
+  color: white;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: white;
+}
+
+/* Buttons */
+button {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.375rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b91c1c; /* Tailwind red-700 */
+}
+
+/* Cards (menu, home sections) */
+/* Menu Section Grid */
+.popular-meals .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Menu Card Styling */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  background-color: #fff;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #4b5563; /* gray-600 */
+  margin-bottom: 1rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Why Choose Us Section */
+.reasons {
+  background-color: #fff7ed; /* Light background */
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.reasons .section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #1f2937; /* Gray-800 */
+}
+
+/* Grid layout */
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Individual reason card */
+.reason-item {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reason-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.reason-item strong {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #dc2626; /* red-600 */
+}
+
+.reason-item p {
+  font-size: 1rem;
+  color: #4b5563; /* gray-600 */
+}
+
+/* Footer */
+footer {
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive Utility */
+@media (max-width: 768px) {
+  nav h1 {
+    font-size: 1.25rem;
+  }
+
+  nav div {
+    font-size: 1rem;
+  }
+
+  header h2 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
